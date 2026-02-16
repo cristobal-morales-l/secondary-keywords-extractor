@@ -1,0 +1,8 @@
+{
+  "name": "keywords-extractor",
+  "scripts": {
+    "dev": "dotnet watch run",
+    "start": "dotnet run",
+    "build": "dotnet build"
+  }
+}
